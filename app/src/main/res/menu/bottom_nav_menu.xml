@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:title="Dashboard"
+        android:icon="@drawable/ic_dashboard" />
+    <item
+        android:id="@+id/nav_habits"
+        android:title="Habits"
+        android:icon="@drawable/ic_habit" />
+    <item
+        android:id="@+id/nav_mood"
+        android:title="Mood"
+        android:icon="@drawable/ic_mood" />
+    <item
+        android:id="@+id/nav_reminder"
+        android:title="Reminder"
+        android:icon="@drawable/ic_water" />
+</menu>

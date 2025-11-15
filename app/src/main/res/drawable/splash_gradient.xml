@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Romantic soft gradient for splash screen -->
+    <gradient
+        android:angle="45"
+        android:startColor="#FFC1E3"
+        android:centerColor="#FFB6C1"
+        android:endColor="#FFD1DC"
+        android:type="linear" />
+
+</shape>

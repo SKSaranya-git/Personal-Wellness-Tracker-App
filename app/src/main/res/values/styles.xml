@@ -1,0 +1,21 @@
+<resources>
+
+    <!-- Toolbar text appearance -->
+    <style name="ToolbarTextAppearance" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Active icon background (pill effect for top nav items) -->
+    <style name="ActiveIndicatorStyle">
+        <!-- background color of active tab indicator -->
+        <item name="android:color">@color/secondary</item>
+        <!-- transparency -->
+        <item name="android:alpha">0.25</item>
+        <!-- gives smooth rounded edges -->
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/windowBackground"
+    android:padding="24dp">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tvHydrationTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hydration Reminder"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnBackground"
+        android:layout_marginBottom="20dp"/>
+
+    <SeekBar
+        android:id="@+id/seekBarInterval"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="11"
+        android:progress="2"
+        android:layout_marginBottom="12dp" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tvSelectedInterval"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="30 minutes"
+        android:textColor="?attr/colorOnBackground"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchEnableReminder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enable Hydration Reminder"
+        android:textColor="?attr/colorOnBackground" />
+
+</LinearLayout>

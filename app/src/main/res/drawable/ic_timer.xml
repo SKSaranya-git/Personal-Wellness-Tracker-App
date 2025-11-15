@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- simple Material-like timer icon -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M15.07,1h-6.14L8.47,3.77c-1.52,0.15-2.91,0.95-3.97,2.18L6,7.48c0.79-0.93,1.84-1.6,3.03-1.94L9.5,2.77h5l0.47,2.77c1.19,0.34,2.24,1.01,3.03,1.94l1.5-1.53c-1.06-1.23-2.45-2.03-3.97-2.18L15.07,1zM12,8a5,5 0 1,0 0,10a5,5 0 0,0 0,-10zM12,10v4l3,1"/>
+</vector>

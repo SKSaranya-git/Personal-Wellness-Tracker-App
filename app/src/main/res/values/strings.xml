@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">WellnessApp</string>
+    <string name="dashboard_title">Your Wellness Dashboard</string>
+    <string name="habits_progress">Daily Habits Progress</string>
+    <string name="progress_text">2/5 habits completed - 40%</string>
+    <string name="mood_trends">Mood Trends</string>
+    <string name="hydration_reminder">Next Hydration Reminder</string>
+    <string name="hydration_countdown">In 25 minutes</string>
+    <string name="home_fragment">🏠 Home Fragment</string>
+
+    <string name="no_reminder_set">❌ No hydration reminder set</string>
+    <string name="next_reminder_countdown">💧 Next hydration reminder in %1$02d:%2$02d</string>
+    <string name="reminder_time">💧 Reminder time! Stay hydrated!</string>
+
+    <string name="no_habits_yet">No habits yet</string>
+
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+
+</resources>

@@ -1,0 +1,30 @@
+<resources>
+    <!-- Base colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Romantic wellness palette -->
+    <color name="primary">#FF69B4</color> <!-- Hot pink -->
+    <color name="primary_dark">#C2185B</color> <!-- Deep rose -->
+    <color name="secondary">#F48FB1</color> <!-- Soft pink -->
+    <color name="secondary_dark">#F06292</color> <!-- Medium pink -->
+    <color name="accent">#FFCDD2</color> <!-- Pale pink accent -->
+    <color name="background">#FFF0F5</color> <!-- Lavender blush -->
+    <color name="textPrimary">#4A148C</color> <!-- Dark purple for text -->
+    <color name="textSecondary">#880E4F</color> <!-- Deep rose secondary text -->
+    <color name="error">#D32F2F</color> <!-- red for errors -->
+
+    <color name="secondary_light">#A9E08D</color>
+    <color name="primary_light">#F8BBD0</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="textHint">#9C9C9C</color>
+
+    <!-- Bottom navigation icons -->
+    <color name="nav_item_icon">#757575</color> <!-- default grey -->
+    <color name="nav_item_icon_active">#03A9F4</color> <!-- active blue/secondary -->
+    <color name="teal_200">#03DAC5</color> <!-- Soft teal -->
+
+    <!-- Containers & subtle elements -->
+    <color name="primaryContainer">#F8BBD0</color> <!-- Soft pink container -->
+    <color name="bottom_nav_color">#FFFFFF</color> <!-- White for BottomNav -->
+</resources>

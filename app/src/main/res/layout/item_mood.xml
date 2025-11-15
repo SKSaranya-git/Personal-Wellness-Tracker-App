@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    android:layout_marginHorizontal="12dp"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="5dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="@color/primary_light"
+    app:cardBackgroundColor="@color/cardBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Date and Time -->
+        <TextView
+            android:id="@+id/moodDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2025-09-24 • 14:35"
+            android:textColor="@color/textHint"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"/>
+
+        <!-- Mood Type -->
+        <TextView
+            android:id="@+id/moodType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😊 Happy"
+            android:textColor="@color/textPrimary"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="6dp"
+            android:fontFamily="sans-serif-medium"/>
+
+        <!-- Mood Note -->
+        <TextView
+            android:id="@+id/moodNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Went for a walk in the park"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
